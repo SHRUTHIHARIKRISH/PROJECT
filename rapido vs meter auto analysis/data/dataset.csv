@@ -1,0 +1,56 @@
+Date,Time,Location,Amount,Status,Ride_Type,Meter_Auto_Fare,Day_Type
+17-03-2026,11:25 PM,Akbar Square 3rd St,0,Cancelled,Auto,25.0,Weekday
+05-02-2026,10:10 PM,K.K. Nagar,0,Cancelled,Bike,25.0,Weekday
+14-03-2026,10:34 AM,Vasantha vihar,168,Completed,Auto,142.6,Weekend
+24-03-2026,02:43 PM,Thiruvalluvar Nagar,265,Completed,Auto,210.5,Weekday
+01-03-2026,11:39 AM,Agaram Perambur Chennai,44,Completed,Auto,55.8,Weekend
+15-02-2026,12:44 AM,Agaram Perambur Chennai,0,Cancelled,Bike,25.0,Weekend
+07-02-2026,12:00 AM,K.K. Nagar,146,Completed,Bike,127.2,Weekend
+04-03-2026,01:54 AM,Crooks Rd,223,Completed,Bike,181.1,Weekday
+02-04-2026,05:12 PM,Thiruvalluvar Nagar,42,Completed,Auto,54.4,Weekday
+04-02-2026,01:18 PM,Crooks Rd,54,Completed,Bike,62.8,Weekday
+13-02-2026,11:29 AM,Vasantha vihar,233,Completed,Auto,188.1,Weekday
+28-02-2026,07:49 PM,Akbar Square 3rd St,170,Completed,Bike,144.0,Weekend
+15-03-2026,09:46 PM,Anna Nagar to T Nagar (Traffic),0,Cancelled,Auto,25.0,Weekend
+13-03-2026,03:32 AM,Vasantha vihar,67,Completed,Auto,71.9,Weekday
+07-03-2026,06:08 AM,Crooks Rd,88,Completed,Bike,86.6,Weekend
+14-02-2026,09:42 AM,Anna Nagar to T Nagar (Traffic),0,Cancelled,Bike,25.0,Weekend
+10-02-2026,04:19 PM,Thiruvalluvar Nagar,0,Cancelled,Bike,25.0,Weekday
+27-03-2026,06:39 AM,Anna Nagar to T Nagar (Traffic),100,Completed,Auto,95.0,Weekday
+21-03-2026,03:06 AM,Agaram Perambur Chennai,0,Cancelled,Bike,25.0,Weekend
+12-02-2026,12:56 PM,Agaram Perambur Chennai,0,Cancelled,Auto,25.0,Weekday
+31-03-2026,12:25 AM,Crooks Rd,203,Completed,Bike,167.1,Weekday
+19-03-2026,06:31 AM,Cooks Rd,0,Cancelled,Auto,25.0,Weekday
+01-02-2026,02:38 AM,Central to K.K. Nagar (Night),144,Completed,Bike,125.8,Weekend
+23-03-2026,03:06 AM,Koyambedu to Pallavaram (Peak),100,Completed,Auto,95.0,Weekday
+16-03-2026,03:43 AM,Central to K.K. Nagar (Night),0,Cancelled,Auto,25.0,Weekday
+12-03-2026,12:04 AM,Pallavaram to Central (Peak),139,Completed,Bike,122.3,Weekday
+10-02-2026,06:07 PM,Cooks Rd,0,Cancelled,Auto,25.0,Weekday
+20-02-2026,02:10 PM,Vasantha vihar,0,Cancelled,Bike,25.0,Weekday
+21-03-2026,10:07 PM,Akbar Square 3rd St,252,Completed,Auto,201.4,Weekend
+07-02-2026,11:44 AM,Anna Nagar to T Nagar (Traffic),0,Cancelled,Auto,25.0,Weekend
+03-02-2026,11:45 AM,Agaram Perambur Chennai,38,Completed,Auto,51.6,Weekday
+07-02-2026,01:29 AM,Agaram Perambur Chennai,233,Completed,Auto,188.1,Weekend
+14-03-2026,09:48 PM,Agaram Perambur Chennai,230,Completed,Bike,186.0,Weekend
+02-02-2026,10:53 PM,Cooks Rd,226,Completed,Auto,183.2,Weekday
+05-02-2026,06:55 PM,Agaram Perambur Chennai,0,Cancelled,Bike,25.0,Weekday
+07-02-2026,08:56 PM,Agaram Perambur Chennai,31,Completed,Bike,46.7,Weekend
+27-02-2026,09:31 PM,Vasantha vihar,37,Completed,Auto,50.9,Weekday
+24-02-2026,01:59 PM,Koyambedu to Anna Nagar (Peak),0,Cancelled,Bike,25.0,Weekday
+18-03-2026,06:57 PM,Pallavaram to Central (Peak),50,Completed,Auto,60.0,Weekday
+05-03-2026,12:00 PM,Crooks Rd,0,Cancelled,Auto,25.0,Weekday
+10-02-2026,07:23 AM,Anna Nagar to T Nagar (Traffic),148,Completed,Auto,128.6,Weekday
+16-03-2026,11:17 AM,Koyambedu to Anna Nagar (Peak),227,Completed,Auto,183.9,Weekday
+20-02-2026,11:55 PM,Thiruvalluvar Nagar,0,Cancelled,Bike,25.0,Weekday
+16-02-2026,11:06 AM,Vasantha vihar,270,Completed,Auto,214.0,Weekday
+22-03-2026,06:43 AM,Agaram Perambur Chennai,0,Cancelled,Bike,25.0,Weekend
+12-03-2026,06:00 AM,Vasantha vihar,0,Cancelled,Bike,25.0,Weekday
+01-03-2026,11:27 PM,Agaram Perambur Chennai,0,Cancelled,Bike,25.0,Weekend
+21-03-2026,02:56 AM,Koyambedu to Pallavaram (Peak),0,Cancelled,Auto,25.0,Weekend
+02-04-2026,04:32 PM,Cooks Rd,71,Completed,Auto,74.7,Weekday
+10-03-2026,10:37 PM,Cooks Rd,101,Completed,Bike,95.7,Weekday
+28-03-2026,05:24 PM,Thiruvalluvar Nagar,189,Completed,Bike,157.3,Weekend
+23-03-2026,07:31 PM,Akbar Square 3rd St,190,Completed,Auto,158.0,Weekday
+27-03-2026,03:13 AM,Central to K.K. Nagar (Night),0,Cancelled,Bike,25.0,Weekday
+10-02-2026,02:44 AM,Thiruvalluvar Nagar,0,Cancelled,Bike,25.0,Weekday
+10-03-2026,04:04 PM,Central to K.K. Nagar (Night),0,Cancelled,Auto,25.0,Weekday
